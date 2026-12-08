@@ -4,7 +4,7 @@
 
 **Jeddah, Saudi Arabia · 10+ years in software engineering, AI, enterprise systems and geospatial technology**
 
-[GitHub](https://github.com/ashehta700) · [Portfolio](https://ahmed-shehta.netlify.app/) · [Email](mailto:ashehta700@gmail.com) · [LinkedIn](https://www.linkedin.com/in/ahmed-shehta)
+[GitHub](https://github.com/ashehta700) · [Portfolio](https://ahmedshehta.online) · [Email](mailto:ashehta700@gmail.com) · [LinkedIn](https://www.linkedin.com/in/ahmed-shehta)
 
 ---
 
